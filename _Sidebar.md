@@ -1,2 +1,2 @@
-* [Conference Poster]()
-* [Promotional Video]()
+[Conference Poster]()
+[Promotional Video]()
