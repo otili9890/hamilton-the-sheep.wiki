@@ -2,7 +2,9 @@ The proof of concept consists of three different activities located at three dif
 
 # Soccer Pong Activity 
 
-This prototype represents the soccer pong activity on a touch screen. In this activity two players play to score points by shooting the ball into the other persons goal. Plays control the ball by flicking it to shoot it in a direction of their choosing or by touching the ball to stop it.
+This prototype represents the soccer pong activity on a touch screen. In this activity two players play to score points by shooting the ball into the other persons goal. Plays control the ball by flicking it to shoot it in a direction of their choosing or by touching the ball to stop 
+
+![soccer_pong_screenshot](https://github.com/otili9890/hamilton-the-sheep/blob/master/prototypes/medium%20fidelity/soccer_pong.png)
 ## [Link](https://drive.google.com/drive/folders/1PFjqhWOF_ZS5W0g28H4oIa8VRPXmr1Si?usp=sharing)
 
 To use this prototype, download the files from the link above and run the executable file. Requires a touchscreen device.
@@ -10,6 +12,12 @@ To use this prototype, download the files from the link above and run the execut
 # Drawing Activity 
 
 This prototype represents the drawing activity. In this activity the user is given a drawing of a location and is asked to draw the location to the best of their ability. This can either be done by touch or by mice input. To use this prototype, download the files from the link in the readme file and run the html file.
+
+Start of the drawing activity. Users will trace the image on the device
+![drawing activity start](https://github.com/otili9890/hamilton-the-sheep/blob/master/prototypes/proof_of_concept/drawing_1.png)
+
+Once time has run out, users drawing will appear here and they will have to find the location based on the original image
+![drawing activity end](https://github.com/otili9890/hamilton-the-sheep/blob/master/prototypes/proof_of_concept/drawing_2.png)
 
 ## [Link](https://drive.google.com/drive/folders/15hBnLNr5T3C4YrO7XD-xzSK6k3ZjBgTq?usp=sharing) 
 
