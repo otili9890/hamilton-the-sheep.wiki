@@ -1,1 +1,0 @@
-(insert Conference poster here)
