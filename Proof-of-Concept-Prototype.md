@@ -17,7 +17,7 @@ Start of the drawing activity. Users will trace the image on the device
 ![drawing activity start](https://github.com/otili9890/hamilton-the-sheep/blob/master/prototypes/proof_of_concept/drawing_1.png)
 
 Once time has run out, users drawing will appear here and they will have to find the location based on the original image
-![drawing activity end](https://github.com/otili9890/hamilton-the-sheep/blob/master/prototypes/proof_of_concept/drawing_2.png)
+![drawing activity end](https://github.com/otili9890/hamilton-the-sheep/blob/master/prototypes/proof_of_concept/drawing_2_fill.png)
 
 ## [Link](https://drive.google.com/drive/folders/15hBnLNr5T3C4YrO7XD-xzSK6k3ZjBgTq?usp=sharing) 
 
