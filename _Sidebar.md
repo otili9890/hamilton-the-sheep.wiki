@@ -1,2 +1,2 @@
 [Conference Poster](https://github.com/otili9890/hamilton-the-sheep/wiki/Conference-Poster)
-[Promotional Video](https://github.com/otili9890/hamilton-the-sheep/wiki/Hamilton-the-Sheep-Wiki#promotional-video)
+[Promotional Video](https://github.com/otili9890/hamilton-the-sheep/wiki/Promotional-Video)
