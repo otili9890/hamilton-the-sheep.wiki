@@ -1,1 +1,3 @@
-Welcome to the hamilton-the-sheep wiki!
+# Conference Poster
+
+(add poster here)
