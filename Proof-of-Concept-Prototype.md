@@ -1,4 +1,4 @@
-The proof of concept consists of three different activities located at three different areas. To fully experience the concept would require the three activities being set up in their respective locations and users navigating from one activity to another based on the information gathered from each activity. Each activity can be accessed individually through the following instructions below.
+The proof of concept consists of three different installations located at three different areas. To fully experience the concept would require the three activities being set up in their respective locations and users navigating from one activity to another based on the information gathered from each activity. Each activity can be accessed individually through the following instructions below.
 
 # Soccer Pong Activity 
 
