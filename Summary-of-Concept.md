@@ -1,1 +1,1 @@
-(add here)
+The problem space that the team explored in this project was focused on first year students' lack of engagement with the UQ campus and with each other.
