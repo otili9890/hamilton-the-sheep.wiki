@@ -2,20 +2,25 @@
 
 * user interviews in information gathering stage
 * observations in information gathering stage
+* created storyboards in information gathering stage
 * created the low fidelity prototype 
 * created the drawing activity for the proof of concept.
 
 # Kelsey 
 
-* created the tapping activity for the proof of concept.
 * user interviews in information gathering stage
 * observations in information gathering stage
+* created sketches in information gathering stage
+* created the tapping activity for the proof of concept.
+
 
 # Gloria 
 
-* created the conference poster
 * user interviews in information gathering stage
 * observations in information gathering stage
+* created the conference poster
+* created the user testing guidelines/observation sheet & questionnaire.
+
 
 # Kendy
 
