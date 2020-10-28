@@ -21,7 +21,7 @@ Once time has run out, users drawing will appear here and they will have to find
 
 ## [Link](https://drive.google.com/drive/folders/15hBnLNr5T3C4YrO7XD-xzSK6k3ZjBgTq?usp=sharing) 
 
-To access prototype, open HTML file.
+To access prototype, download the files from the link above and open the HTML file. 
 
 # Tapping Activity
 
