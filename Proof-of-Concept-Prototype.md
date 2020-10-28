@@ -2,7 +2,7 @@ The proof of concept consists of three different installations located at three 
 
 # Soccer Pong Activity 
 
-This prototype represents the soccer pong activity on a touch screen. In this activity two players play to score points by shooting the ball into the other persons goal. Plays control the ball by flicking it to shoot it in a direction of their choosing or by touching the ball to stop 
+This prototype represents the soccer pong activity on a touch screen. In this activity two players play to score points by shooting the ball into the other persons goal. Plays control the ball by flicking it to shoot it in a direction of their choosing or by touching the ball to stop. Once a player has a won, a clue will appear that guides them to the next installation.
 
 ![soccer_pong_screenshot](https://github.com/otili9890/hamilton-the-sheep/blob/master/prototypes/medium%20fidelity/soccer_pong.png)
 ## [Link](https://drive.google.com/drive/folders/1PFjqhWOF_ZS5W0g28H4oIa8VRPXmr1Si?usp=sharing)
