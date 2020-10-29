@@ -25,6 +25,8 @@ To access prototype, download the files from the link above and open the HTML fi
 
 # Tapping Activity
 
+This prototype represents the tapping activity. In this activity the user has to click on the jacaranda blossom before it falls to the bottom of the screen. Each successful click earns a point, and the user can fail three times before the game is over. The jacaranda blossom falls a little faster each time so the game becomes progressively more difficult.
+
 ![jacaranda tap activity](https://raw.githubusercontent.com/otili9890/hamilton-the-sheep/master/prototypes/proof_of_concept/Jacaranda%20tap.png)
 ## [Link]()
 
