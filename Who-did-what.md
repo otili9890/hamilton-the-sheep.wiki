@@ -1,8 +1,9 @@
 # Otis
 
+* managed team, delegating roles and staying up to date with progress
 * user interviews in information gathering stage
 * observations in information gathering stage
-* created storyboards in information gathering stage
+* created scenarios in information gathering and prototyping stages
 * created the low fidelity prototype 
 * created the drawing activity for the proof of concept.
 
