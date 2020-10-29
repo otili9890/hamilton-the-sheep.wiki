@@ -21,6 +21,8 @@
 * observations in information gathering stage
 * created the conference poster
 * created the user testing guidelines/observation sheet & questionnaire.
+* came up with addition location specifoc ideas
+* built physical components of exhibit
 
 
 # Kendy
