@@ -39,8 +39,8 @@ The installation would be an annoyance if put in an area with large amounts of t
 # Improving the design
 
 At this point the team had a solid foundation from the research gathered and decided to work on the experience itself through the creation 
-of a interactive medium fidelity prototype. The concept was also improved upon by making it a "treasure hunt" style installation. The medium fidelity prototype created was a fully interactive soccer pong game in which two players control by touch screen. 
-The treasure hunt aspect comes in at the end of the soccer pong game in which the installation gives the users a clue that guides them to a 
+of a interactive medium fidelity prototype. The concept was also improved upon by making it a "treasure hunt" style installation. The medium fidelity prototype created was a fully interactive in which two players control by touch screen. 
+The treasure hunt aspect comes in at the end of the [soccer pong game ](https://github.com/otili9890/hamilton-the-sheep/blob/master/prototypes/medium%20fidelity/medium_prototype.readme) in which the installation gives the users a clue that guides them to a 
 different location of UQ.
 
 Medium fidelity prototype at the start. 
@@ -51,14 +51,21 @@ Medium fidelity prototype at the end showing treasure hunt clue
 
 ## Week 10 Stand up
 
-//explain what happened from feedback. why we didnt change it due to lack of time and resources\
-//explain tutors told us to focus on secret spaces/special places of uq.\
-//state we went on walkabouts around UQ to find nice places, link pictures maybe.
+During the week 10 stand up, the team was able to gather feedback from their medium fidelity prototype as well as\
+gained suggestions on how to proceed with their design. Before the stand up, the team wasn't completely confident
+in how to proceed in their design. The tutors suggested the team focus on different locations at UQ and also on 
+connecting users to the UQ specific location. The team was able to focus on different locations at UQ but
+due to time constraints were not able to completely connect the users to the UQ specific locations through the activities.   
+From the feedback, the team explored several different locations at [UQ](https://github.com/otili9890/hamilton-the-sheep/upload/master/design/spint%20consultations/exploring%20uq) and brainstormed more [potential ideas](https://github.com/otili9890/hamilton-the-sheep/blob/master/design/spint%20consultations/design%20features.docx)
+for the concept. The outcome of the brainstorming formed what would would be the teams proof of concept. 
 
 ## Proof of Concept Creation
 
-//explain the proof of concept. 3 different installations at 3 different uq locations. One leads to the next. Promotes interaction with campus\
-//promotes users exploring the campus. 
+The proof of concept was then created. The idea behind the proof of concept is three different installations located at three different locations 
+at UQ. Users would start off with the soccer pong activity in a fairly known location at UQ (the great court). 
+Once they finish the activity, the installation would give the users a clue that would lead them to the second installation. The clue would be a vague
+one that would require users to explore UQ in order to find the second installation. This process would repeat until users have experienced all three
+installations. The process of users obtaining clues and exploring UQ to find the next installation fulfills the teams original goal of connecting students to the campus. 
 
 
 
