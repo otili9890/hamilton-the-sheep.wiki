@@ -25,6 +25,7 @@ To access prototype, download the files from the link above and open the HTML fi
 
 # Tapping Activity
 
+![jacaranda tap activity](https://raw.githubusercontent.com/otili9890/hamilton-the-sheep/master/prototypes/proof_of_concept/Jacaranda%20tap.png)
 ## [Link]()
 
 (TODO here)
