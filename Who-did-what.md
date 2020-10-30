@@ -12,7 +12,7 @@
 * user interviews in information gathering stage
 * observations in information gathering stage
 * created sketches in information gathering stage
-* created the tapping activity for the proof of concept.
+* created the tapping jacaranda activity for the proof of concept.
 
 
 # Gloria 
@@ -21,7 +21,7 @@
 * observations in information gathering stage
 * created the conference poster
 * created the user testing guidelines/observation sheet & questionnaire.
-* came up with addition location specifoc ideas
+* came up with addition location specific ideas
 * built physical components of exhibit
 
 
